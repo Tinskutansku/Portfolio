@@ -182,8 +182,8 @@
     .hero-actions .btn{ flex:1 1 100%; }
     .af-body{ padding:14px 12px 14px; }
     .af-title{ font-size:24px; }
-    .af-rows li{ grid-template-columns:22px 1fr auto; }
-    .af-rows .t{ display:none; }
+    .af-rows li{ grid-template-columns:22px 1fr auto; row-gap:2px; }
+    .af-rows .t{ grid-column:2 / -1; grid-row:2; white-space:normal; overflow:visible; }
     .af-bar > span{ display:none; }
     .af-map text{ font-size:14px; }
   }
@@ -413,7 +413,7 @@
       </div>
     </div>
 
-    <div class="ajuri-frame" id="ajuri-demo" role="img" aria-label="Ajuri-sovellus optimoi kuvauspäivän ajot. Kolme kuskia hakee näyttelijät hotellilta, kotoa ja lentoasemalta kuvauspaikalle Otaniemeen.">
+    <div class="ajuri-frame" id="ajuri-demo">
       <div class="af-bar"><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><span>ajuri · ajolista</span><em class="af-status" id="af-status">Optimoidaan…</em></div>
       <div class="af-body">
         <div class="af-head">
@@ -426,7 +426,7 @@
         <div class="af-cost">
           <strong id="af-cost">+0 €</strong><span>päivän lisäkustannus · 3 kuskia</span>
         </div>
-        <svg class="af-map" viewBox="0 0 600 290" aria-hidden="true">
+        <svg class="af-map" viewBox="0 0 600 290" role="img" aria-label="Reittikartta. Kolme kuskia hakee näyttelijät hotellilta, kotoa ja lentoasemalta kuvauspaikalle Otaniemeen.">
           <path class="sea" d="M0,226 C60,218 110,244 150,238 C190,232 215,250 262,240 C300,232 330,258 360,252 C395,246 410,238 445,244 C500,252 540,234 600,242 L600,290 L0,290 Z"/>
           <path class="road" d="M100,128 Q300,64 580,112"/>
           <path class="road" d="M40,160 Q300,148 600,176"/>
